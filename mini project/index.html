@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+
+        <form action="" id="travelProfileForm" class="glass">
+
+            <!-- personal details  -->
+            <h3>Personal Details</h3>
+            <div class="related-fields" id="personal-details">
+                <!-- <h3>Personal Details</h3> -->
+                <div class="twos">
+                    <div class="field">
+                        <label for="emp-name">Employee Name</label><br>
+                        <input type="text" name="emp-name">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="emp-id">Employee Id</label><br>
+                        <input type="text" name="emp-id">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="twos">
+                    <div class="field">
+                        <label for="emp-email">Employee Email Address</label><br>
+                        <input type="email" name="emp-email">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="emp-pemail">Personal Email Address</label><br>
+                        <input type="email" name="emp-pemail">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="twos">
+                    <div class="field">
+                        <label for="emp-phone">Phone No</label><br>
+                        <input type="tel" name="emp-phone">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="emp-aadhar">Aadhar Card No</label><br>
+                        <input type="text" name="emp-aadhar">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="twos">
+                    <div class="field">
+                        <label for="emp-birth">Date Of Birth</label><br>
+                        <input type="date" name="emp-birth">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="emp-adr">Residential Address</label><br>
+                        <input type="text" name="emp-adr">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- passport  -->
+            <h3>Passport Details</h3>
+            <div class="related-fields" id="passport-details">
+                <!-- <h3>Passport Details</h3> -->
+                <div class="twos">
+                    <div class="field">
+                        <label for="passport-no">Passport No</label><br>
+                        <input type="text" name="passport">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="passport-expiry">Passport Expiry</label><br>
+                        <input type="date" name="passport-date">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- veg no-veg  -->
+            <h3>Choose Preferred Food Type</h3>
+            <div class="related-fields" id="food-details">
+                <div class="field">
+                    <input type="radio" name="food" value="veg" id="veg-id"> 
+                    <label for="veg-id">Veg</label>
+                    <input type="radio" name="food" value="non-veg" id="non-veg-id">
+                    <label for="non-veg-id">Non-veg</label><br>
+                    <span></span>
+                </div>
+            </div>
+
+
+            <!-- ffn  -->
+            <h3>Frequent Flyer Details</h3>
+            <div class="related-fields" id="ffn-details">
+                <!-- <h3>Frequent Flyer Details</h3> -->
+                <div class="twos">
+                    <div class="field">
+                        <label for="airline-name">Airline Name</label><br>
+                        <input type="text" name="airline-name" id="airline-name">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="ffn">Frequent Flyer Number</label><br>
+                        <input type="text" name="ffn" id="ffn">
+                        <span></span>
+                    </div>
+                </div>
+                <button type="button" id="ffn-add">Add</button>
+                <table id="ffn-table" border="1">
+                    <thead>
+                        <tr>
+                            <th>Sr No</th>
+                            <th>Airline Name</th>
+                            <th>Frequent Flyer Number</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Table entries will be added here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Club Memberships Details  -->
+            <h3>Club Memberships Details</h3>
+            <div class="related-fields" id="club-details">
+                <!-- <h3>Club Memberships Details</h3> -->
+                <div class="twos">
+                    <div class="field">
+                        <label for="club-name">Club Name</label><br>
+                        <input type="text" name="club-name" id="club-name">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="membership-no">Membership Number</label><br>
+                        <input type="text" name="membership-no" id="membership-no">
+                        <span></span>
+                    </div>
+                </div>
+                <button type="button" id="membership-add">Add</button>
+                <table id="club-table" border="1">
+                    <thead>
+                        <tr>
+                            <th>Sr No</th>
+                            <th>Club Name</th>
+                            <th>Membership Number</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Table entries will be added here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+
+
+            <!-- visa  -->
+            <h3>Visa Details</h3>
+            <div class="related-fields" id="visa-details">
+                <div class="twos">
+                    <div class="field">
+                        <label for="visa-type">Choose visa type:</label><br>
+                        <select name="visa-type" id="visa-type">
+                        <option value="select">Select Visa Type</option>
+                        <option value="employment-visa">Employment Visa</option>
+                        <option value="business-visa">Business Visa</option>
+                        <option value="project-visa">Project Visa</option>
+                        <option value="tourist-visa">Tourist visa</option>
+                        </select>
+                        <span></span>
+                    </div>
+                    
+
+                    <div class="field">
+                        <label for="issuing-country">Choose issuing country:</label><br>
+                        <select name="issuing-country" id="issuing-country">
+                        <option value="Select">Select</option>
+                        <option value="India">India</option>
+                        <option value="US">US</option>
+                        <option value="UK">UK</option>
+                        <option value="Australia">Australia</option>
+                        </select>
+                        <span></span>
+                    </div>
+                    
+                </div>
+
+                <div class="twos">
+                    <div class="field">
+                        <label for="visa-number">Visa Number</label><br>
+                        <input type="text" name="visa-number" id="visa-number">
+                        <span></span>
+                    </div>
+                    
+
+                    <div class="field">
+                        <label for="visa-validity">Visa Validity</label><br>
+                        <input type="date" name="visa-validity" id="visa-date">
+                        <span></span>
+                    </div>
+                </div>
+
+
+
+                <button type="button" id="visa-add">Add</button>
+                <table id="visa-table" border="1">
+                    <thead>
+                        <tr>
+                            <th>Sr No</th>
+                            <th>Visa Type</th>
+                            <th>Issuing Country</th>
+                            <th>Visa Number</th>
+                            <th>Visa Validity</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                         <!-- Table entries will be added here dynamically  -->
+                    </tbody>
+                </table>
+            </div> 
+
+            <!-- emergency contact -->
+            <h3>Emergency Contact</h3>
+            <div class="related-fields" id="emergency-details">
+                <div class="twos">
+                    <div class="field">
+                        <label for="emergency-name">Emergency Contact Name</label><br>
+                        <input type="text" name="emergency-name">
+                        <span></span>
+                    </div>
+                    <div class="field">
+                        <label for="emergency-phone">Emergency Contact Number</label><br>
+                        <input type="tel" name="emergency-phone">
+                        <span></span>
+                    </div>
+                </div>
+ 
+            </div>
+            
+            <div class="submit-btns">
+                <button type="submit" class="btn-m">Save</button>
+                <button type="button" id="cancel-btn" class="btn-m">Cancel</button>
+            </div>
+        </form>
+        
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

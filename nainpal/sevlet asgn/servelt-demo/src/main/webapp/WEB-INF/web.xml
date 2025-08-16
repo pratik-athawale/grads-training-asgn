@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://java.sun.com/xml/ns/javaee"
+    xsi:schemaLocation="http://java.sun.com/xml/ns/javaee
+    http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+    id="WebApp_ID"
+    version="3.0"
+>
+  <display-name>FresherDemo</display-name>
+
+  <servlet>
+    <servlet-name>user-page</servlet-name>
+    <servlet-class>package1.UserPage</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>user-page</servlet-name>
+    <url-pattern>/user-page</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>auth-page</servlet-name>
+    <servlet-class>package1.Auth_forward</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>auth-page</servlet-name>
+    <url-pattern>/auth-Page</url-pattern>
+  </servlet-mapping>
+
+
+  <servlet>
+    <servlet-name>redirect-demo</servlet-name>
+    <servlet-class>package1.RedirectDemo</servlet-class>
+    <init-param>
+      <param-name>redirectURL</param-name>
+      <param-value>https://www.ansira.com</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>redirect-demo</servlet-name>
+    <url-pattern>/redirect-Demo</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>adr-page</servlet-name>
+    <servlet-class>package1.ServletContextDemo</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>adr-page</servlet-name>
+    <url-pattern>/adr-page</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>include1</servlet-name>
+    <servlet-class>package1.Include1</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>include1</servlet-name>
+    <url-pattern>/include1</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>include2</servlet-name>
+    <servlet-class>package1.Include2</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>include2</servlet-name>
+    <url-pattern>/include2</url-pattern>
+  </servlet-mapping>
+
+  <context-param>
+    <param-name>address</param-name>
+    <param-value>Sky One Corporate Park, Vimannagar Pune</param-value>
+  </context-param>
+
+</web-app>

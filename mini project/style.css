@@ -1,0 +1,113 @@
+:root {
+    --space: 15px;
+    /* --bg: rgba(219, 109, 46, 0.356); */
+    --bg: #a3cef1;
+}
+
+body {
+    margin: 0;
+}
+
+/* section {
+    background-color: var(--bg);
+} */
+
+.glass {
+    border: 1px solid black;
+    border-top: none;
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 0 10px 3px grey;
+}
+
+h3 {
+    text-align: center;
+    margin: 0;
+    border-top: 1px solid black;
+    padding: var(--space) 0;
+}
+
+.related-fields {
+    padding: 0px var(--space) 0px var(--space);
+}
+
+.twos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.field {
+    width: 47%;
+    padding-bottom: var(--space);
+}
+
+input, select {
+    padding: 10px;
+    width: 100%; 
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+input[type="radio"]{
+    width: auto;
+}
+
+/* input {
+    outline-color: var(--bg);
+} */
+
+table {
+    width: 100%;
+}
+
+table,td,th {
+    border-collapse: collapse;
+    margin: var(--space) auto;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--bg);
+}
+
+span {
+    color: red;
+    font-size: 15px;
+}
+
+button {
+    background-color: white;
+    outline: none;
+    border: 1px solid black;
+}
+
+
+.submit-btns {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid black;
+    padding: var(--space);
+}
+
+.submit-btns button {
+    width: 47%;
+    padding: 10px;
+    background-color: #0077b6;
+    color: white;
+}
+
+button:hover {
+    /* background-color: var(--bg); */
+    cursor: pointer;
+}
+
+@media screen and (max-width: 640px) {
+    .twos {
+        flex-direction: column;
+    }
+    .field {
+        width: 100%;
+    }
+}

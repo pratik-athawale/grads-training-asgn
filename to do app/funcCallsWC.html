@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Component Example</title>
+</head>
+<body>
+    <button id="createComponentButton">Create Web Component</button>
+
+    <script>
+        class MyComponent extends HTMLElement {
+            constructor() {
+                super();
+            }
+
+            connectedCallback() {
+                // Create a shadow DOM for the custom element
+                const shadowRoot = this.attachShadow({ mode: 'open' });
+
+                // Create a container div
+                const container = document.createElement('div');
+
+                // Create a paragraph element
+                const p = document.createElement('p');
+                p.textContent = 'Hello, Web Component!';
+
+                // Append the paragraph to the container
+                container.appendChild(p);
+
+                // Apply styles
+                const style = document.createElement('style');
+                style.textContent = `
+                    p {
+                        color: blue;
+                    }
+                `;
+
+                // Append the elements to the shadow DOM
+                shadowRoot.appendChild(style);
+                shadowRoot.appendChild(container);
+            }
+        }
+
+        customElements.define('my-component', MyComponent);
+
+        function createAndDisplayComponent() {
+            const myElement = document.createElement('my-component');
+            document.body.appendChild(myElement);
+        }
+
+        const createComponentButton = document.getElementById('createComponentButton');
+        createComponentButton.addEventListener('click', createAndDisplayComponent);
+    </script>
+</body>
+</html>

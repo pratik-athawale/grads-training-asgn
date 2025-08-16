@@ -1,0 +1,95 @@
+body{
+    font-family: sans-serif;
+    min-height: 100vh;
+    background-color: rgba(219, 109, 46, 0.356);
+}
+
+main {
+    padding: 25px;
+    max-width: 800px;
+    /* border: 1px solid blue; */
+    margin: auto;
+    min-height: 100vh;
+    background-color: #fff;
+    box-shadow: 0 0 10px 5px grey;
+}
+
+h1 {
+    text-align: center;
+}
+
+.twos {
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+
+table {
+    width: 100%;
+}
+
+table,td,th {
+    border-collapse: collapse;
+    margin: auto;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: rgba(219, 109, 46, 0.356);
+}
+
+#myTable {
+    display: none;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    font-size: medium;
+    background-color: teal;
+    border: none;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(15, 78, 78);
+}
+
+input {
+    padding: 10px;
+    width: 100%; 
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+section {
+    /* border: 1px solid pink; */
+    margin-bottom: 60px;
+}
+
+.field {
+    /* border: 1px solid orange; */
+    width: 47%;
+    margin: 0 0 10px 0;
+}
+
+span {
+    display: block;
+    height: 20px;
+    width: 100%;
+    /* background-color: yellow; */
+    color: red;
+    font-size: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    .twos {
+        flex-direction: column;
+    }
+    .field {
+        width: 100%;
+    }
+}

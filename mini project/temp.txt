@@ -1,0 +1,76 @@
+Section 1: Personal Details 
+
+  
+
+.Employee Name: [Input Field] [Readonly & pre-filled]
+
+.Employee ID: [Input Field] [Readonly & pre-filled]
+
+.Employee Email Address: [Input Field] [Readonly & pre-filled]
+
+.Personal Email Address: [Input Field] 
+
+.Phone Number: [Input Field] 
+
+.Adhaar Details: [Input Field] 
+
+.Residential Address: [Input Field] 
+
+.Date of Birth: [Input Field] 
+
+ 
+
+Section 2: Passport Details  
+
+.Passport Number: [Input Field] 
+
+*Country of Issue: [Input Field] 
+
+.Expiry Date: [Input Field] 
+
+ 
+
+Section 3: Visa Information  
+
+.Visa Type: [Input Field (e.g., Tourist, Business)] 
+
+.Visa Expiry Date: [Input Field] 
+
+.Visa Issuing Country 
+
+ 
+
+Section 5: Frequent Flyer Information  
+
+.Airline: [Input Field] 
+
+.Frequent Flyer Number: [Input Field] 
+
+ 
+
+Section 6: Club Memberships  
+
+.Club Name: [Input Field] 
+
+.Membership Number: [Input Field] 
+
+ 
+
+Section 7: Emergency Contact  
+
+.Emergency Contact Name: [Input Field] 
+
+.Emergency Contact Number: [Input Field] 
+
+ 
+
+ 
+
+Save Changes 
+
+Cancel 
+
+
+
+
+

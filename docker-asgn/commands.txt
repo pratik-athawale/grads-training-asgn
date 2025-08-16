@@ -1,0 +1,16 @@
+brew install colima
+brew install docker
+brew install docker-compose
+
+colima start
+
+cd Documents/Assignments/docker-asgn
+
+docker-asgn % docker build -t custom-nginx
+
+docker-asgn % docker run -d -p 160:80 custom-nginx
+
+docker-asgn % docker ps
+
+http://localhost:160/
+
